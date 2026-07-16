@@ -245,11 +245,9 @@ This project demonstrates practical implementation of:
 
 ---
 
-## Authors
+## Author
 
-- Sai Meghana
-- K. Lakshmi Anvitha
-- P. Pavitra
+Sai Meghana
 
 ---
 
